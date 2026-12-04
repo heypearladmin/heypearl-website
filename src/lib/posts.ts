@@ -19,6 +19,188 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "albany-area-agent-first-10-weeks-ai-visibility",
+    eyebrow: "Client Story",
+    seoTitle: "What 10 Weeks Delivers: An Albany Agent's Early AI Visibility Results",
+    metaDescription: "A new engagement starting from Domain Power 1, zero ranked keywords, and no reviews. Here is what the first 2.5 months produced for an Albany, OR agent, and what is still ahead.",
+    h1: "What 10 Weeks Delivers: An Albany Agent's Early AI Visibility Results (and What's Still Ahead)",
+    excerpt: "Most case studies show the finish line. This one shows the first 2.5 months: a perfect site health score, hundreds of AI citations, and 30 keywords from zero, alongside the things that had not started yet, like reviews and local map presence. Here is an honest early read.",
+    quickAnswer: "An independent agent in Albany, OR began a HeyPearl engagement with a Domain Power of 1, a Domain Authority of 3, zero ranked keywords, no Google Business Profile reviews, and no AI citations on any platform, competing against agents with 55 to 164 reviews. Within about 2.5 months, website health reached 100/100 across 115 pages, the site earned 686 AI citations with 67.6% positive sentiment across 8 tracked Albany-area topics, it ranked #1 for AI visibility in Neighborhood Insights and Selling Strategies, and Google Search Console tracked 30 keywords from zero, including a top keyword cluster in positions 2 to 4. Reviews and local pack visibility had not yet begun. The results are documented and anonymized as 'The Albany Area Agent' on HeyPearl's public case studies and Recent Wins pages.",
+    publishedAt: "2026-12-03",
+    readTime: "7 min read",
+    image: "/images/website-blog-90-day-ai-visibility-roadmap.webp",
+    content: `## An honest look at the early weeks
+
+Most success stories begin at the end. This one begins about ten weeks in, which is the point where many businesses are deciding whether an engagement is working. It is also the stage where the numbers look the least like a finished case study, and that makes it useful: it shows what the first months of this kind of work tend to produce and what they do not.
+
+## The starting point
+
+Albany sits in Oregon's mid-Willamette Valley, a growing market where established brokerages and national listing portals dominate local real estate search. This agent started with a Domain Power of 1 and a Domain Authority of 3, which are low authority scores for a young site. There were zero ranked keywords, no Google Business Profile reviews, and no AI citations on any platform. The competing agents held between 55 and 164 reviews and entrenched local map positions.
+
+With that baseline, the plan was to build in a deliberate order: get the technical foundation right first, establish AI authority next, and let the review and local map channels compound behind it.
+
+## Month one: a perfect technical foundation
+
+The first visible result arrived at day 30. The site reached a website health score of 100 out of 100 across 115 fully optimized pages, with a 95 out of 100 Technical pillar score, after all identified technical issues were resolved in the first month. Nothing about that is dramatic to a visitor, and it is not meant to be. It is the groundwork that lets content and entity signals take effect instead of being undermined by errors.
+
+## Weeks six to eight: AI citations arrive
+
+By day 54, the site had earned 686 AI citations across major platforms, with 67.6% positive sentiment, and ranked as the #1 AI visibility source in two topics: Neighborhood Insights and Selling Strategies. The work behind this was an AEO content and entity strategy built around eight tracked Albany-area real estate topics.
+
+For an agent who started with no AI citations at all, this is the headline of the early period: AI engines had begun to recognize and cite the site long before it had a review count or a map presence to match the competition.
+
+## Search starts to move too
+
+Google Search results were moving at the same time, from a very low base. By day 55, search impressions were up 210% month over month to 558, average ranking position had reached 8.6, and 23 keywords were being tracked. At about 2.5 months, Search Console was tracking 30 keywords from zero, with 738 organic impressions, and the top keyword cluster was appearing in positions 2 to 4, generating 92 monthly impressions.
+
+These are small numbers in absolute terms, and they should be read that way. What matters is that they went from none to something within weeks, and that the strongest positions belong to a keyword cluster rather than a single lucky query.
+
+## What had not started yet
+
+It is just as important to name what the first 10 weeks did not deliver. Review velocity had not yet begun: the profile still had no reviews, against competitors holding 55 to 164. Local pack visibility, the map results that rely heavily on reviews and the Business Profile, was also still ahead. These are the next phase, not failures of the first one.
+
+That sequencing is the point. A newer site cannot shortcut the technical and entity groundwork, and it makes little sense to push for reviews and map visibility before the site that those searches lead to is ready.
+
+## How to read an early engagement
+
+Three takeaways stand out. First, the earliest wins tend to be technical and AI-related, because they depend on structure and clarity rather than accumulated authority or review counts. Second, small search numbers early on are normal; look at whether they are growing and where they come from. Third, an honest early report should say what has not started yet, because that is what tells you where the next gains will come from.
+
+## Who this early picture fits
+
+If you are starting from low authority, with no reviews and no search presence, expect the first two to three months to look like this: a clean technical foundation, early AI citations, and a small but growing search footprint, with reviews and the local map following. If a provider promises review counts and top map positions in the first month, that is worth questioning.`,
+    faq: [
+      {
+        q: "Is this a real client, or a composite example?",
+        a: "This is a real, documented engagement. The client's real name is not used publicly. HeyPearl anonymizes client case studies with a hyperlocal identity label, in this case 'The Albany Area Agent', and the metrics here match the figures published on HeyPearl's case studies and Recent Wins pages, sourced from Google Search Console and AI visibility monitoring data."
+      },
+      {
+        q: "What does a Domain Power of 1 mean?",
+        a: "Domain Power and Domain Authority are third-party scores of how much authority a website has accumulated, mainly through links. Values of 1 and 3 are very low, which is typical of a brand-new site and means there is little existing authority to build on."
+      },
+      {
+        q: "Why had reviews not started in the first 10 weeks?",
+        a: "The engagement was sequenced technical foundation first, AI authority next, and reviews and local pack visibility after. A site with a clean foundation gives later review and map work something solid to lead people to."
+      },
+      {
+        q: "How can a site get AI citations before it has reviews or strong rankings?",
+        a: "AI engines weigh entity clarity, structured data, and the quality and structure of content, which a new site can build quickly. Citations can therefore appear before the review count and search authority that take longer to accumulate."
+      },
+      {
+        q: "Are 558 impressions and 30 keywords good results?",
+        a: "They are small in absolute terms, but they went from zero in about 2.5 months and were growing. Early search numbers should be judged by direction and source, not size. Results vary by market and starting point, so this is one documented example, not a guarantee."
+      }
+    ],
+    conclusion: "The first ten weeks of an engagement rarely look like a finished case study, and this one is a good example of an honest early read: a perfect technical foundation, 686 AI citations, and 30 keywords from zero, with reviews and local map presence still ahead. Knowing what to expect early, and what is still coming, is how you judge an engagement fairly.",
+    internalLinks: [
+      { label: "Read the full case study", href: "/results/case-studies" },
+      { label: "See the latest monthly wins", href: "/results/recent-wins" },
+      { label: "Your 90-Day AI Visibility Roadmap", href: "/insights/90-day-ai-visibility-roadmap" },
+      { label: "How to Read Your Monthly SEO and AI Visibility Report", href: "/insights/how-to-read-monthly-seo-ai-visibility-report" },
+      { label: "Book a strategy call", href: "/contact" }
+    ],
+    imagePrompt: "Reused image: website-blog-90-day-ai-visibility-roadmap.webp (overhead view of a planning timeline with sticky notes on a wooden desk).",
+    imageFilename: "website-blog-90-day-ai-visibility-roadmap.webp",
+  },
+  {
+    slug: "how-to-ask-for-google-reviews-the-right-way",
+    eyebrow: "Reputation Authority",
+    seoTitle: "How to Ask for Google Reviews the Right Way (Without Breaking the Rules)",
+    metaDescription: "Reviews help people and AI engines trust you, but asking badly can get them removed. Here is a simple, compliant process for collecting more Google reviews, with sample messages.",
+    h1: "How to Ask for Google Reviews the Right Way (Without Breaking the Rules)",
+    excerpt: "Everyone agrees reviews matter, and most businesses still do not have a system for getting them. Here is a short, repeatable process for asking at the right moment, making it easy, and staying inside Google's rules.",
+    quickAnswer: "To collect more Google reviews the right way, ask every customer at the moment they are most satisfied, make it one tap with your Google Business Profile review link, ask for an honest review rather than a five-star one, and never offer incentives or ask only happy customers. Follow the ask with a short text or email, reply to every review, and keep a steady flow instead of occasional bursts. Google prohibits incentivized reviews, selectively soliciting positive reviews, and fake or employee-written reviews, and violating those rules can get reviews removed.",
+    publishedAt: "2026-11-26",
+    readTime: "7 min read",
+    image: "/images/website-blog-reputation-signals-ai-recommendations.webp",
+    content: `## Why a system beats good intentions
+
+Most businesses know reviews matter. Review count, rating, and recency influence whether people choose you, how you show up in local results, and how AI engines judge whether you are trustworthy. But reviews rarely arrive on their own. They arrive when someone asks, at the right moment, in a way that is easy. This guide is about building that habit without crossing the lines that get reviews removed.
+
+## Know the rules first
+
+Google publishes policies on reviews, and they change over time, so read the current version before you build a process. The core principles are stable and worth following:
+
+**No incentives.** Do not offer discounts, gifts, entries, or anything of value in exchange for a review.
+
+**No review gating.** Do not ask only your happiest customers for reviews, or steer unhappy customers to a private channel while sending happy ones to Google. Ask everyone.
+
+**No fake or conflicted reviews.** Do not write reviews yourself, have employees or family write them, or buy them.
+
+**No pressure on content.** Do not dictate what the review should say or discourage negative feedback.
+
+Other platforms have their own rules, so check each one you use. Following these principles protects you: a review that violates policy can be removed, and a pattern of violations can damage a profile.
+
+## Step one: ask at the right moment
+
+The best time to ask is when the customer is most aware of the value you delivered. For a real estate agent that is often right after a closing, when the keys are handed over or the client says thank you. For a service business, it is right after the job is completed and checked. A request made weeks later competes with everything else in the customer's life.
+
+## Step two: make it one tap
+
+Every extra step loses people. Use your Google Business Profile's review link, which opens the review box directly, and put it where the customer already is: in a text message, an email, or a printed card with a QR code. Do not send people to search for your business and find the review button themselves.
+
+## Step three: ask personally, then follow up
+
+A personal request, in person or by phone, works better than a cold message. Then send the link in writing so it is easy to act on. If you hear nothing, one gentle reminder a week or so later is reasonable. More than that starts to feel like pressure.
+
+## Step four: ask for an honest review
+
+Ask for an honest review of their experience. Do not ask for five stars, and do not suggest wording. If you want to help, you can mention that specific details help future customers, such as what you helped with and the neighborhood. That is guidance about usefulness, not a script for praise.
+
+## Sample messages
+
+A short text after closing: "Thank you again, it was a pleasure helping you. If you have a minute, an honest review would help others find a good fit. Here is the link: [your review link]."
+
+A follow-up a week later: "Just a quick reminder in case it slipped by. If you would like to share your experience, here is the link: [your review link]. Thank you either way."
+
+## Step five: reply to every review
+
+Reply to every review, positive and negative, briefly and professionally. Replies show future customers how you treat people, and a calm, helpful response to a critical review often builds more trust than silence. Do not argue, and never share private details about a client.
+
+## Steady beats sudden
+
+Recent, steady reviews are a stronger trust signal than a single burst followed by silence. Documented engagements have used a concentrated asking campaign to build a base quickly, but the aim afterward is a steady flow, which means building the ask into every completed job rather than treating it as an event.
+
+## Common mistakes
+
+Asking only after great experiences, offering a small thank-you gift, writing the review for the customer, sending the link without a personal ask, and never replying are the usual ones. Each is easy to avoid once the process is written down.
+
+## How to tell it is working
+
+Track four things: total review count, average rating, how many arrived in the last 90 days, and Business Profile interactions such as calls and direction requests. Growth in recent reviews together with rising profile interactions is a sign that trust is building, not just that a number went up.`,
+    faq: [
+      {
+        q: "Can I offer a discount or gift for a Google review?",
+        a: "No. Google prohibits offering anything of value in exchange for a review. Ask honestly and let the customer decide."
+      },
+      {
+        q: "Can I only ask my happy customers for reviews?",
+        a: "No. Selectively asking only satisfied customers, or steering unhappy ones elsewhere, is called review gating and goes against Google's policies. Ask every customer."
+      },
+      {
+        q: "What is the best time to ask for a review?",
+        a: "Right after the customer has seen the value you delivered, such as at or just after a closing for a real estate agent, or right after a completed job for a service business."
+      },
+      {
+        q: "How do I make it easy to leave a review?",
+        a: "Use the direct review link from your Google Business Profile and send it by text or email, or put it on a card with a QR code, so the customer can leave a review in one tap."
+      },
+      {
+        q: "Should I reply to every review?",
+        a: "Yes. Brief, professional replies to positive and negative reviews show future customers how you treat people. Never share private client details in a reply."
+      }
+    ],
+    conclusion: "Collecting reviews is a habit more than a campaign: ask everyone at the right moment, make it one tap, ask for an honest review, reply to what comes in, and stay inside Google's rules. Done consistently, it builds the trust signal that people and AI engines both rely on, without putting your profile at risk.",
+    internalLinks: [
+      { label: "Reputation Signals in the AI Era", href: "/insights/reputation-signals-ai-era-reviews-recommendations" },
+      { label: "From Zero Reviews to Veteran Community Authority", href: "/insights/leavenworth-team-zero-reviews-to-veteran-authority" },
+      { label: "From Invisible on the Map to 66.7% Local Pack Coverage", href: "/insights/seattle-luxury-agent-local-pack-visibility" },
+      { label: "Local AI Search Optimization", href: "/insights/local-ai-search-optimization" },
+      { label: "Book a strategy call", href: "/contact" }
+    ],
+    imagePrompt: "Reused image: website-blog-reputation-signals-ai-recommendations.webp (phone on a marble desk showing a five-star review icon, soft natural light).",
+    imageFilename: "website-blog-reputation-signals-ai-recommendations.webp",
+  },
+  {
     slug: "how-to-read-monthly-seo-ai-visibility-report",
     eyebrow: "Reporting",
     seoTitle: "How to Read Your Monthly SEO and AI Visibility Report",
