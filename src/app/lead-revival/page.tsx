@@ -9,6 +9,7 @@ import { OverflowingCRM } from '@/components/lead-revival/OverflowingCRM';
 import { ProcessSteps } from '@/components/lead-revival/ProcessSteps';
 import { SubNav } from '@/components/lead-revival/SubNav';
 import { LeadForm } from '@/components/lead-revival/LeadForm';
+import { CtaTracker } from '@/components/lead-revival/CtaTracker';
 import {
   problemScenarios,
   capabilities,
@@ -18,6 +19,10 @@ import {
   responsible,
   faqs,
   leadRevival,
+  whatYouGet,
+  whatWeNeed,
+  differentiators,
+  aiAndPeople,
 } from '@/lib/lead-revival';
 import { site } from '@/lib/site';
 
@@ -75,6 +80,7 @@ export default function LeadRevivalPage() {
   return (
     <>
       <SubNav />
+      <CtaTracker />
 
       {/* 1 — HERO */}
       <section className="relative overflow-hidden bg-gradient-to-b from-white to-cream pb-20 pt-12 sm:pb-28 sm:pt-16" aria-labelledby="hero-heading">
@@ -148,6 +154,10 @@ export default function LeadRevivalPage() {
                   Circumstances change. A contact who wasn&rsquo;t ready last year may be ready now &mdash; and the agent who
                   reaches out first is usually the one they remember.
                 </p>
+                <p className="mt-5 max-w-2xl text-[0.95rem] leading-relaxed text-body">
+                  One honest caveat: not every old contact can be contacted. Consent, opt-outs and Do Not Contact rules decide who
+                  you can reach and how &mdash; which is why the first step is an audit, not a blast.
+                </p>
               </Reveal>
             </div>
             <div className="lg:sticky lg:top-44 lg:col-span-5">
@@ -204,6 +214,32 @@ export default function LeadRevivalPage() {
               );
             })}
           </ul>
+          <Reveal>
+            <div className="mt-10 grid gap-5 rounded-2xl border border-sand bg-white p-7 shadow-card md:grid-cols-2">
+              <div>
+                <h3 className="font-display text-lg font-bold text-navy">What the AI helps with</h3>
+                <ul className="mt-4 space-y-2">
+                  {aiAndPeople.ai.map((t) => (
+                    <li key={t} className="flex items-start gap-2 text-sm text-body">
+                      <Check size={16} className="mt-0.5 shrink-0 text-blue" aria-hidden="true" />
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h3 className="font-display text-lg font-bold text-navy">What people still do</h3>
+                <ul className="mt-4 space-y-2">
+                  {aiAndPeople.people.map((t) => (
+                    <li key={t} className="flex items-start gap-2 text-sm text-body">
+                      <Check size={16} className="mt-0.5 shrink-0 text-green-500" aria-hidden="true" />
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </Reveal>
           <div className="mt-12 text-center">
             <LinkButton href={leadRevival.formAnchor} size="lg" withArrow>Book Your Lead Revival Strategy Call</LinkButton>
           </div>
@@ -224,6 +260,39 @@ export default function LeadRevivalPage() {
           <div className="mt-14">
             <ProcessSteps />
           </div>
+
+          <div className="mt-20 grid gap-6 lg:grid-cols-5">
+            <Reveal className="lg:col-span-3">
+              <div className="h-full rounded-2xl border border-sand bg-surface p-7">
+                <h3 className="font-display text-xl font-bold text-navy">What you get</h3>
+                <ul className="mt-5 grid gap-5 sm:grid-cols-2">
+                  {whatYouGet.map((g) => (
+                    <li key={g.title}>
+                      <p className="font-display text-base font-bold text-navy">{g.title}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-body">{g.body}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+            <Reveal className="lg:col-span-2" delay={0.08}>
+              <div className="h-full rounded-2xl bg-navy p-7 text-white">
+                <h3 className="font-display text-xl font-bold text-white">What we need from you</h3>
+                <ul className="mt-5 space-y-3">
+                  {whatWeNeed.map((n) => (
+                    <li key={n} className="flex items-start gap-2 text-sm leading-relaxed text-white/85">
+                      <Check size={16} className="mt-0.5 shrink-0 text-green-300" aria-hidden="true" />
+                      {n}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+          </div>
+          <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-body">
+            Your audit may show that only part of your database can be contacted. That&rsquo;s valuable to know before you spend
+            another dollar on outreach &mdash; and we don&rsquo;t promise any number of replies, appointments or transactions.
+          </p>
         </Container>
       </section>
 
@@ -305,6 +374,23 @@ export default function LeadRevivalPage() {
           <p className="mx-auto mt-10 max-w-2xl text-center text-lg leading-relaxed text-body">
             You may not need more leads. You may need a better system for working the leads you already have.
           </p>
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {differentiators.map((d, i) => (
+              <Reveal key={d.title} delay={i * 0.07}>
+                <div className="h-full rounded-2xl border border-sand bg-white p-7 shadow-card">
+                  <h3 className="font-display text-lg font-bold text-navy">{d.title}</h3>
+                  <ul className="mt-4 space-y-3">
+                    {d.points.map((p) => (
+                      <li key={p} className="flex items-start gap-2 text-sm leading-relaxed text-body">
+                        <Check size={16} className="mt-0.5 shrink-0 text-green-500" aria-hidden="true" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </Container>
       </section>
 

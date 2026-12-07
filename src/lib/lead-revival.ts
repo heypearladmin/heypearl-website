@@ -95,7 +95,7 @@ export const steps = [
     title: 'Restart Conversations',
     short: 'Restart',
     body: 'Use AI-assisted outreach and automated follow-up to reconnect with prospects, using messaging you’ve approved.',
-    detail: ['Approved, personalized first messages', 'Follow-up that pauses when someone replies', 'Opt-outs honored immediately'],
+    detail: ['Approved, personalized first messages', 'Follow-up that pauses when someone replies', 'Opt-out requests processed promptly'],
   },
   {
     n: 4,
@@ -142,7 +142,7 @@ export const audiences = [
 export const responsible = [
   {
     title: 'Do Not Contact is respected',
-    body: 'Anyone who has asked not to be contacted is excluded, and opt-out replies are honored.',
+    body: 'Anyone who has asked not to be contacted is excluded, and opt-out requests are processed promptly.',
   },
   {
     title: 'Consent and regulations',
@@ -185,11 +185,19 @@ export const faqs = [
   },
   {
     q: 'How does the system handle people who don’t want to be contacted?',
-    a: 'Opt-out requests (such as replying STOP or asking to be removed) are honored, those contacts are suppressed from further outreach, and your existing Do Not Contact and suppression lists are applied before outreach begins.',
+    a: 'Opt-out requests (such as replying STOP or asking to be removed) are processed promptly, those contacts are suppressed from further outreach, and your existing Do Not Contact and suppression lists are applied before outreach begins.',
   },
   {
     q: 'Is this suitable for individual agents and large teams?',
     a: 'Both. The approach works for a solo agent with a few thousand contacts and can be configured for teams and brokerages with larger or more complex databases. Scope and process are shaped to your size and setup.',
+  },
+  {
+    q: 'What will I need to provide?',
+    a: 'Typically an export of your contacts, a note on where those leads came from, any opt-out or Do Not Contact lists you already keep, approval of the messages we draft, and a named person who will answer interested replies. We\u2019ll confirm the exact list on your strategy call.',
+  },
+  {
+    q: 'How long until I see replies?',
+    a: 'It depends on your database, how your sending channels are set up and registered, and how quickly messages are approved. We won\u2019t promise a timeline or results before we\u2019ve looked at your data. Starting with a small group lets us check quality and responses before widening.',
   },
   {
     q: 'How do I get started?',
@@ -218,3 +226,54 @@ export const crmSuggestions = [
   'Spreadsheet only',
   'None',
 ] as const;
+
+export const whatYouGet = [
+  {
+    title: 'A database audit',
+    body: 'A clear picture of your contacts: who may be eligible to re-engage, by which channel, who should be excluded, and where the data needs cleaning.',
+  },
+  {
+    title: 'An approved outreach plan',
+    body: 'Messages written for each kind of past contact. Nothing goes out until you approve it.',
+  },
+  {
+    title: 'Replies understood and routed',
+    body: 'Responses are read, sorted by interest, and the people who raise their hand reach you with a short summary of the conversation.',
+  },
+  {
+    title: 'Reporting you can trust',
+    body: 'Actual activity \u2014 messages sent, replies, opt-outs, opportunities \u2014 clearly separated from estimates.',
+  },
+] as const;
+
+export const whatWeNeed = [
+  'An export of your contacts (a spreadsheet or CRM export is fine)',
+  'Where your leads came from, and any consent records you keep',
+  'Your existing opt-out or Do Not Contact lists',
+  'Your approval of the messages before they are used',
+  'A named person who will respond to interested replies promptly',
+] as const;
+
+export const differentiators = [
+  {
+    title: 'Compared with hiring an ISA',
+    points: [
+      'Follow-up doesn\u2019t depend on one person\u2019s calendar or availability.',
+      'Every message, reply and outcome is recorded.',
+      'A person is still needed for real conversations and appointments \u2014 this gives your ISA, or you, warm replies instead of a cold list.',
+    ],
+  },
+  {
+    title: 'Compared with a typical drip campaign',
+    points: [
+      'Starts with an audit of who can actually be contacted, not a blast to a tag.',
+      'Different messages for different kinds of past contacts.',
+      'Replies are read and routed, with human review for anything sensitive.',
+    ],
+  },
+] as const;
+
+export const aiAndPeople = {
+  ai: ['Draft messages from templates you approve', 'Sort replies by interest', 'Summarize conversations for hand-off', 'Keep follow-up consistent'],
+  people: ['Decide who may be contacted and how', 'Approve every message', 'Handle real conversations and appointments', 'Review anything sensitive or unclear'],
+} as const;
