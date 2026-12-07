@@ -24,7 +24,7 @@ export function OverflowingCRM({ className }: { className?: string }) {
         <div className="flex items-center justify-between border-b border-sand bg-cream px-4 py-3">
           <p className="text-xs font-semibold text-navy">All Contacts</p>
           <span className="rounded-full bg-orange-50 px-2.5 py-0.5 text-[0.65rem] font-bold text-orange-600">
-            9,847 unworked &middot; illustrative
+            Unworked contacts &middot; illustrative
           </span>
         </div>
         <ul className="relative max-h-[22rem] divide-y divide-divider overflow-hidden">

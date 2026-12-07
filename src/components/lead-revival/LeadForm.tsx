@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { ConsentBlock } from '@/components/forms/ConsentBlock';
 import { databaseSizes, crmSuggestions } from '@/lib/lead-revival';
 import { site } from '@/lib/site';
+import { trackLead } from '@/lib/track';
 
 type FormState = {
   fullName: string;
@@ -66,6 +67,7 @@ export function LeadForm() {
       });
       const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
       if (!res.ok || !data.ok) throw new Error(data.error || 'Something went wrong. Please try again.');
+      trackLead('lead_revival_form');
       setStatus({ type: 'success' });
       setV(initial);
     } catch (err) {
@@ -81,8 +83,7 @@ export function LeadForm() {
         </span>
         <h3 className="mt-5 font-display text-2xl text-navy">Request received.</h3>
         <p className="mx-auto mt-3 max-w-md leading-relaxed text-body">
-          Thanks &mdash; the HeyPearl team will review your details and follow up to schedule your Lead Revival strategy call,
-          typically within one business day.
+          Thanks &mdash; the HeyPearl team will review your details and follow up to schedule your Lead Revival strategy call.
         </p>
       </div>
     );

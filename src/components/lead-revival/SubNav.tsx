@@ -56,7 +56,7 @@ export function SubNav() {
           href={leadRevival.formAnchor}
           className="inline-flex items-center rounded-full bg-orange px-4 py-1.5 text-sm font-semibold text-white shadow-soft transition-colors hover:bg-orange-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-orange focus-visible:ring-offset-2"
         >
-          Book a Strategy Call
+          Request an Audit
         </a>
       </div>
     </div>

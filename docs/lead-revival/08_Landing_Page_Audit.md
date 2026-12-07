@@ -88,3 +88,25 @@ Files reviewed: `src/app/lead-revival/page.tsx`, `src/lib/lead-revival.ts` (all 
 3. GHL capture route (after env vars confirmed).
 4. "What you get/need" + differentiator sections.
 5. Internal links + OG image after approval.
+
+---
+
+## 9. Fix status (updated 2026-12-08, branch `fix/lead-revival-audit-fixes`, not merged or deployed)
+
+| Audit item | Status |
+|---|---|
+| Soften "honored immediately" → "processed promptly" | ✅ Done |
+| Remove implied-performance numbers (hero funnel, "9,847") | ✅ Done — hero now shows numberless pipeline stages + an audit view with arbitrary bars and a disclaimer |
+| Remove "typically within one business day" | ✅ Done |
+| "AI helps with / people still do" strip | ✅ Added |
+| "What you get / what we need" + expectation-setting line | ✅ Added |
+| ISA and drip-campaign differentiators | ✅ Added |
+| FAQ: "What will I need to provide?", "How long until I see replies?" | ✅ Added (no timeline promised) |
+| Consent caveat in Problem section | ✅ Added |
+| Sub-nav CTA differentiated ("Request an Audit") | ✅ Done |
+| Conversion events (GA4 `generate_lead` + CTA clicks, Meta `Lead`) | ✅ Added; verified firing in a browser test with stubbed globals |
+| Form → GHL capture with email fallback | ✅ Code added; **success path unverified** (needs real `GHL_API_KEY` + `GHL_LOCATION_ID`; optional `GHL_LEAD_REVIVAL_WORKFLOW_ID`). Failure path verified with a fake token (GHL returned 401, route returned 502, no personal data logged) |
+| FAQ "What does it cost?" | ⏸ Held — needs Misti-approved wording |
+| Internal links, dedicated OG image, index/noindex decision | ⏸ Held — need Misti's approval of public positioning |
+| Optional qualifying fields / short-form A/B test | ⏸ Held — weigh against form friction once there is traffic |
+| Counsel review of consent wording | ⏸ Open **[LEGAL]** |
